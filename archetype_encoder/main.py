@@ -6,9 +6,10 @@ import json
 import os
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
-from archetype_encoder.endpoints import LIMITLESS_LABS_MAIN_PAGE, LIMITLESS_LABS_STANDINGS_ENDPOINT, LIMITLESS_LABS_PAIRINGS_ENDPOINT
+from endpoints import LIMITLESS_LABS_MAIN_PAGE, LIMITLESS_LABS_STANDINGS_ENDPOINT, LIMITLESS_LABS_PAIRINGS_ENDPOINT
 
 CATEGORY = 'MA'
+DAY_DIFFERENCE = 5
 
 base_dir = os.path.dirname(os.path.abspath(__file__))
 
@@ -121,11 +122,19 @@ def get_tournaments():
 
         # Get Date
         date_string = divs[1].contents[3]
-        month = date_string.split()[0]
-        day, year = re.search(r"–(\d+), (\d{4})", date_string).groups()
-        date = datetime.strptime(f"{month} {day} {year}", "%B %d %Y")
 
-        if date < (datetime.now() - timedelta(days=14)):
+        pattern = r"(\w+) \d+[–-](?:(\w+) )?(\d+), (\d{4})"
+        match = re.match(pattern, date_string.strip())
+
+        start_month, end_month, day, year = match.groups()
+
+        month = end_month if end_month else start_month
+        date = datetime.strptime(
+            f"{month} {day} {year}",
+            "%B %d %Y"
+        )
+
+        if date < (datetime.now() - timedelta(days=DAY_DIFFERENCE)):
             break
 
         # Get Tour ID

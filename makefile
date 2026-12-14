@@ -7,3 +7,6 @@ clean-datasets:
 
 major-report:
 	python3 archetype_encoder/main.py
+
+crop:
+	python3 image_cropper/main.py

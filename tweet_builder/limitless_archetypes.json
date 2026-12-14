@@ -1,0 +1,106 @@
+{
+    "Dragapult": {
+        "id": 284,
+        "variant": 0
+    },
+    "Basic Box": {
+        "id": 339,
+        "variant": 0
+    },
+    "Slowking": {
+        "id": 322,
+        "variant": 0
+    },
+    "N's Zoroark": {
+        "id": 320,
+        "variant": 0
+    },
+    "Mega Excadrill": {
+        "id": 376,
+        "variant": 0
+    },
+    "Hydrapple": {
+        "id": 352,
+        "variant": 0
+    },
+    "Crustle": {
+        "id": 341,
+        "variant": 0
+    },
+    "Dragapult Dudunsparce": {
+        "id": 284,
+        "variant": 12
+    },
+    "Dragapult Blaziken": {
+        "id": 284,
+        "variant": 9
+    },
+    "Festival Lead": {
+        "id": 336,
+        "variant": 0
+    },
+    "Alakazam Dudunsparce": {
+        "id": 350,
+        "variant": 1
+    },
+    "Dragapult Dusknoir": {
+        "id": 284,
+        "variant": 3
+    },
+    "Mega Rayquaza": {
+        "id": 377,
+        "variant": 0
+    },
+    "Dhelmise": {
+        "id": 374,
+        "variant": 0
+    },
+    "Rocket's Honchkrow": {
+        "id": 356,
+        "variant": 0
+    },
+    "Talonflame Dusknoir": {
+        "id": 382,
+        "variant": 0
+    },
+    "Sharpedo Toxtricity": {
+        "id": 354,
+        "variant": 1
+    },
+    "Lucario Hariyama": {
+        "id": 345,
+        "variant": 1
+    },
+    "Lopunny Dudunsparce": {
+        "id": 353,
+        "variant": 2
+    },
+    "Greninja": {
+        "id": 287,
+        "variant": 0
+    },
+    "Seaking Festival Lead": {
+        "id": 336,
+        "variant": 1
+    },
+    "Grimmsnarl Froslass": {
+        "id": 329,
+        "variant": 1
+    },
+    "Mega Lucario": {
+        "id": 345,
+        "variant": 0
+    },
+    "Cynthia's Garchomp": {
+        "id": 332,
+        "variant": 0
+    },
+    "Ethan's Typhlosion": {
+        "id": 333,
+        "variant": 0
+    },
+    "Mega Venusaur": {
+        "id": 346,
+        "variant": 0
+    }
+}
